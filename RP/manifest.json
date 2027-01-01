@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Elytra Mace Auto (Wemmbu style)",
+    "description": "Resources for the Elytra Mace Auto behavior pack (pack icon).",
+    "uuid": "6e814fa7-d0b3-4296-0ecc-a7d5260b18f6",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 70]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "7f925ab8-e1c4-43a7-1fdd-b8e6371c29a7",
+      "version": [1, 0, 0]
+    }
+  ]
+}

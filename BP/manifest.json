@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Elytra Mace Auto (Wemmbu style)",
+    "description": "Auto firework boost while gliding + auto stows elytra before landing so the mace smash registers.",
+    "uuid": "4c6f2d85-be91-4074-cdaa-85b304e9f6d4",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 70]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "5d703e96-cfa2-4185-debb-96c415fa07e5",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "entry": "scripts/main.js",
+      "uuid": "8a036bc9-f2d5-44b8-2eee-c9f7482d3ba8",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.17.0"
+    }
+  ]
+}
